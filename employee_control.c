@@ -98,6 +98,12 @@ void searchRecord(){
 
 }
 
+void showNumber(){
+
+    printf("Calisan Sayisi %d dir\n",num);
+    void showMenu();
+}
+
 
 void showMenu(){
 
@@ -110,7 +116,8 @@ void showMenu(){
     printf("Yeni Calisan Ekleyiniz(2)\n");
     printf("Calisan Siliniz(3)\n");
     printf("Calisan ID bilgisini girip Bilgilerini Getiriniz(4)\n");
-    printf("Cikis Yapiniz(5)\n");
+    printf("Toplam Calisan Sayisini Goster(5)\n");
+    printf("Cikis Yapiniz(6)\n");
     scanf("%d",&option);
 
     if (option == 1)
@@ -130,6 +137,11 @@ void showMenu(){
         searchRecord();
     }
     else if (option == 5)
+    {
+        showNumber();
+    }
+    
+    else if (option == 6)
     {
         return;
     }
