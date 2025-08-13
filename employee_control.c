@@ -46,6 +46,31 @@ void build(){
 
 }
 
+void insert(){
+
+    if (num < max)
+    {
+        printf("Calisanin Adini Giriniz: \n");
+        scanf("%s",&emp[num].name);
+        printf("Calisanin ID sini Giriniz:\n");
+        scanf("%d",&emp[num].code);
+        printf("Calisanin Meslegini Giriniz:\n");
+        scanf("%s",&emp[num].job);
+        printf("Calisanin Deneyimini Giriniz:\n");
+        scanf("%d",&emp[num].exp);
+        printf("Calisanin Yasini Giriniz:\n");
+        scanf("%d",&emp[num].age);
+        printf("\n");
+    }
+    else{
+        printf("Maximum Calisan Sayisini Astiniz!\n");
+    }
+    
+
+
+
+}
+
 
 void showMenu(){
 
@@ -67,7 +92,7 @@ void showMenu(){
     }
     else if (option == 2)
     {
-        /* code */
+        insert();
     }
     else if (option == 3)
     {
