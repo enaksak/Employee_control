@@ -3,6 +3,8 @@
 #include <string.h>
 #define max 20
 
+
+
 struct employee
 {
     char name[20];
@@ -41,6 +43,8 @@ void build(){
         printf("\n");
 
     }
+
+    void showMenu();
     
     
 
@@ -66,6 +70,29 @@ void insert(){
         printf("Maximum Calisan Sayisini Astiniz!\n");
     }
     
+
+    void showMenu();
+
+}
+
+void searchRecord(){
+    int code;
+    printf("Calisan Bilgilerini Ulasmak Icin ID sini giriniz:\n");
+    scanf("%d",&code);
+    for (int i = 0; i < num; i++)
+    {
+        if (emp[i].code == code)
+        {
+            printf("Ad: %s\n",emp[i].name);
+            printf("Meslek: %s\n",emp[i].job);
+            printf("Deneyim: %d\n",emp[i].exp);
+            printf("Yas: %d\n",emp[i].age);
+            break;
+        }
+        
+    }
+    
+    void showMenu();
 
 
 
@@ -100,7 +127,7 @@ void showMenu(){
     }
     else if (option == 4)
     {
-        /* code */
+        searchRecord();
     }
     else if (option == 5)
     {
