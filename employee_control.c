@@ -1,4 +1,5 @@
 #include <stdio.h>
+#include <ctype.h> 
 #include <stdlib.h>
 #include <string.h>
 #define max 20
@@ -44,7 +45,7 @@ void build(){
 
     }
 
-    void showMenu();
+    showMenu();
     
     
 
@@ -71,7 +72,7 @@ void insert(){
     }
     
 
-    void showMenu();
+    showMenu();
 
 }
 
@@ -92,7 +93,7 @@ void searchRecord(){
         
     }
     
-    void showMenu();
+    showMenu();
 
 
 
@@ -101,9 +102,46 @@ void searchRecord(){
 void showNumber(){
 
     printf("Calisan Sayisi %d dir\n",num);
-    void showMenu();
+    showMenu();
+}
+void deleteIndex(int i){
+
+    int j;
+    for ( j = 1; j < (num-1); j++)
+    {
+        strcpy(emp[j].name,emp[j+1].name);
+        emp[j].code=emp[j+1].code;
+        strcpy(emp[j].job,emp[j+1].job);
+        emp[j].exp=emp[j+1].exp;
+        emp[j].age=emp[j+1].age;
+
+    }
+    
+
+
 }
 
+void deleteRecord(){
+
+    int code;
+    printf("Calisani Silmek Icin ID sini giriniz:\n");
+    scanf("%d",&code);
+    for (int i = 0; i < num; i++)
+    {
+        if (emp[i].code == code)
+        {
+            deleteIndex(i);
+            num--;
+            printf("Basarili Bir Sekilde Calisani Sildiniz\n");
+            break;
+        }
+        
+    }
+    return;
+
+
+
+}
 
 void showMenu(){
 
@@ -130,7 +168,7 @@ void showMenu(){
     }
     else if (option == 3)
     {
-        /* code */
+        deleteRecord();
     }
     else if (option == 4)
     {
