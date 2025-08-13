@@ -1,6 +1,51 @@
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
+#define max 20
+
+struct employee
+{
+    char name[20];
+    int code;
+    char job[20];
+    int exp;
+    int age;
+
+};
+struct employee emp[20];
+int num;
+
+void build(){
+    printf("Max Calisan Sayisi: %d\n",max);
+    printf("Lutfen calisan Sayisini Giriniz:\n");
+    scanf("%d",&num);
+    if (num>20)
+    {
+        printf("Max Calisan Sayisini astiniz. Calisan Sayisi Maximum %d olabilir\n",max);
+        num=max;
+    }
+    printf("Lutfen Calisan Bilgilerini Giriniz: \n");
+    for (int i = 0; i < num; i++)
+    {   
+        printf("%d . Calisan Bilgilerini Giriniz\n",i+1);
+        printf("Calisanin Adini Giriniz: \n");
+        scanf("%s",&emp[i].name);
+        printf("Calisanin ID sini Giriniz:\n");
+        scanf("%d",&emp[i].code);
+        printf("Calisanin Meslegini Giriniz:\n");
+        scanf("%s",&emp[i].job);
+        printf("Calisanin Deneyimini Giriniz:\n");
+        scanf("%d",&emp[i].exp);
+        printf("Calisanin Yasini Giriniz:\n");
+        scanf("%d",&emp[i].age);
+        printf("\n");
+
+    }
+    
+    
+
+}
+
 
 void showMenu(){
 
@@ -18,7 +63,7 @@ void showMenu(){
 
     if (option == 1)
     {
-        /* code */
+        build();
     }
     else if (option == 2)
     {
